@@ -363,7 +363,8 @@ footer{background:#fff;border-top:1px solid var(--border);
 <script>
 (function(){
   var tabs = document.querySelectorAll('.tab-link[data-tab]');
-  var sections = ['objectives','prereading','activity','challenge','slides'];
+  var scrollSections = ['objectives','prereading','activity','challenge'];
+  var slidesMode = false;
 
   function setActive(id) {
     tabs.forEach(function(t){
@@ -375,15 +376,17 @@ footer{background:#fff;border-top:1px solid var(--border);
 
   tabs.forEach(function(t){
     t.addEventListener('click', function(){
+      slidesMode = (t.dataset.tab === 'slides');
       setActive(t.dataset.tab);
     });
   });
 
-  // Update active tab based on scroll position
+  // Update active tab based on scroll position — never fires when slides tab is open
   window.addEventListener('scroll', function(){
-    var scrollY = window.scrollY + 120; // offset for sticky bars
-    var current = sections[0];
-    sections.forEach(function(id){
+    if (slidesMode) return;
+    var scrollY = window.scrollY + 120;
+    var current = scrollSections[0];
+    scrollSections.forEach(function(id){
       var el = document.getElementById(id);
       if(el && el.getBoundingClientRect().top + window.scrollY <= scrollY){
         current = id;

@@ -25,7 +25,7 @@ A map of what AI can do today, the difference between open and closed models, a 
 | 20–40 min | The map: AI families, Hugging Face as the hub for open models |
 | 40–60 min | Guided lab — card sort in groups of three (mixing biology and CS backgrounds): 12 research and clinical tasks sorted into AI, traditional, or hybrid |
 | 60–80 min | Challenge: the headline audit |
-| 80–90 min | The data rule and three tiers; first failure-log entry |
+| 80–90 min | The data rule and four tiers; first failure-log entry |
 
 ## The four tests before reaching for AI
 
@@ -33,6 +33,17 @@ A map of what AI can do today, the difference between open and closed models, a 
 2. **Can the answer be checked?** If you cannot verify the output, AI is risky however good it sounds.
 3. **What does an error cost?** A wrong email is cheap. A wrong dose or a wrong statistic is not.
 4. **How sensitive is the data?** Tier 3 and Tier 4 data rule out public AI tools, whatever the task.
+
+## The four data tiers
+
+| Tier | Data | What AI may do | Required human gate |
+|------|------|---------------|---------------------|
+| **1** | Public sources only (published papers, public databases) | Any public AI tool | None beyond normal critical appraisal |
+| **2** | De-identified or anonymised institutional data | Institutionally approved tools only | PI or data-governance sign-off |
+| **3** | Identified patient data, unpublished results, lab-confidential information | No public AI tool; approved on-premises or private-cloud tools only | IRB / data-governance approval |
+| **4** | Regulated clinical data (HIPAA, GDPR), raw genomic data under a DUA | No AI tool without explicit data-use agreement coverage | Legal and compliance review |
+
+**Rule for this course:** no Tier 3 or Tier 4 data in any public AI tool. Check whether you are signed in with a personal or an institutional account before pasting anything.
 
 ## Materials
 

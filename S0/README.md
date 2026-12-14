@@ -30,7 +30,7 @@ A working understanding of when AI is and isn't the right tool, hands-on experie
 | File | Description |
 |---|---|
 | [`AI_Workshop.ipynb`](AI_Workshop.ipynb) | Main hands-on notebook — open in Colab |
-| [`Session_0_Intro.pptx`](<Session_0_Intro.pptx>) | Session slides |
+| [`S0.pdf`](S0.pdf) | Session slides (PDF) |
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Yonatanzor/ai-workshop/blob/main/S0/AI_Workshop.ipynb)
 
